@@ -10,33 +10,206 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AffiliateRouteImport } from './routes/affiliate'
+import { Route as ApiRouteImport } from './routes/api'
+import { Route as AsetRouteImport } from './routes/aset'
+import { Route as BillingRouteImport } from './routes/billing'
+import { Route as CreateRouteImport } from './routes/create'
+import { Route as FavoritesRouteImport } from './routes/favorites'
+import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as GenjutsuRouteImport } from './routes/genjutsu'
+import { Route as ImageRouteImport } from './routes/image'
+import { Route as MotionRouteImport } from './routes/motion'
+import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as VideoRouteImport } from './routes/video'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AffiliateRoute = AffiliateRouteImport.update({
+  id: '/affiliate',
+  path: '/affiliate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiRoute = ApiRouteImport.update({
+  id: '/api',
+  path: '/api',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AsetRoute = AsetRouteImport.update({
+  id: '/aset',
+  path: '/aset',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BillingRoute = BillingRouteImport.update({
+  id: '/billing',
+  path: '/billing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CreateRoute = CreateRouteImport.update({
+  id: '/create',
+  path: '/create',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FavoritesRoute = FavoritesRouteImport.update({
+  id: '/favorites',
+  path: '/favorites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GenjutsuRoute = GenjutsuRouteImport.update({
+  id: '/genjutsu',
+  path: '/genjutsu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImageRoute = ImageRouteImport.update({
+  id: '/image',
+  path: '/image',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MotionRoute = MotionRouteImport.update({
+  id: '/motion',
+  path: '/motion',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideoRoute = VideoRouteImport.update({
+  id: '/video',
+  path: '/video',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/affiliate': typeof AffiliateRoute
+  '/api': typeof ApiRoute
+  '/aset': typeof AsetRoute
+  '/billing': typeof BillingRoute
+  '/create': typeof CreateRoute
+  '/favorites': typeof FavoritesRoute
+  '/gallery': typeof GalleryRoute
+  '/genjutsu': typeof GenjutsuRoute
+  '/image': typeof ImageRoute
+  '/motion': typeof MotionRoute
+  '/projects': typeof ProjectsRoute
+  '/settings': typeof SettingsRoute
+  '/video': typeof VideoRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/affiliate': typeof AffiliateRoute
+  '/api': typeof ApiRoute
+  '/aset': typeof AsetRoute
+  '/billing': typeof BillingRoute
+  '/create': typeof CreateRoute
+  '/favorites': typeof FavoritesRoute
+  '/gallery': typeof GalleryRoute
+  '/genjutsu': typeof GenjutsuRoute
+  '/image': typeof ImageRoute
+  '/motion': typeof MotionRoute
+  '/projects': typeof ProjectsRoute
+  '/settings': typeof SettingsRoute
+  '/video': typeof VideoRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/affiliate': typeof AffiliateRoute
+  '/api': typeof ApiRoute
+  '/aset': typeof AsetRoute
+  '/billing': typeof BillingRoute
+  '/create': typeof CreateRoute
+  '/favorites': typeof FavoritesRoute
+  '/gallery': typeof GalleryRoute
+  '/genjutsu': typeof GenjutsuRoute
+  '/image': typeof ImageRoute
+  '/motion': typeof MotionRoute
+  '/projects': typeof ProjectsRoute
+  '/settings': typeof SettingsRoute
+  '/video': typeof VideoRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/affiliate'
+    | '/api'
+    | '/aset'
+    | '/billing'
+    | '/create'
+    | '/favorites'
+    | '/gallery'
+    | '/genjutsu'
+    | '/image'
+    | '/motion'
+    | '/projects'
+    | '/settings'
+    | '/video'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/affiliate'
+    | '/api'
+    | '/aset'
+    | '/billing'
+    | '/create'
+    | '/favorites'
+    | '/gallery'
+    | '/genjutsu'
+    | '/image'
+    | '/motion'
+    | '/projects'
+    | '/settings'
+    | '/video'
+  id:
+    | '__root__'
+    | '/'
+    | '/affiliate'
+    | '/api'
+    | '/aset'
+    | '/billing'
+    | '/create'
+    | '/favorites'
+    | '/gallery'
+    | '/genjutsu'
+    | '/image'
+    | '/motion'
+    | '/projects'
+    | '/settings'
+    | '/video'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AffiliateRoute: typeof AffiliateRoute
+  ApiRoute: typeof ApiRoute
+  AsetRoute: typeof AsetRoute
+  BillingRoute: typeof BillingRoute
+  CreateRoute: typeof CreateRoute
+  FavoritesRoute: typeof FavoritesRoute
+  GalleryRoute: typeof GalleryRoute
+  GenjutsuRoute: typeof GenjutsuRoute
+  ImageRoute: typeof ImageRoute
+  MotionRoute: typeof MotionRoute
+  ProjectsRoute: typeof ProjectsRoute
+  SettingsRoute: typeof SettingsRoute
+  VideoRoute: typeof VideoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +221,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/affiliate': {
+      id: '/affiliate'
+      path: '/affiliate'
+      fullPath: '/affiliate'
+      preLoaderRoute: typeof AffiliateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api': {
+      id: '/api'
+      path: '/api'
+      fullPath: '/api'
+      preLoaderRoute: typeof ApiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aset': {
+      id: '/aset'
+      path: '/aset'
+      fullPath: '/aset'
+      preLoaderRoute: typeof AsetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/billing': {
+      id: '/billing'
+      path: '/billing'
+      fullPath: '/billing'
+      preLoaderRoute: typeof BillingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/create': {
+      id: '/create'
+      path: '/create'
+      fullPath: '/create'
+      preLoaderRoute: typeof CreateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/favorites': {
+      id: '/favorites'
+      path: '/favorites'
+      fullPath: '/favorites'
+      preLoaderRoute: typeof FavoritesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/genjutsu': {
+      id: '/genjutsu'
+      path: '/genjutsu'
+      fullPath: '/genjutsu'
+      preLoaderRoute: typeof GenjutsuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/image': {
+      id: '/image'
+      path: '/image'
+      fullPath: '/image'
+      preLoaderRoute: typeof ImageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/motion': {
+      id: '/motion'
+      path: '/motion'
+      fullPath: '/motion'
+      preLoaderRoute: typeof MotionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video': {
+      id: '/video'
+      path: '/video'
+      fullPath: '/video'
+      preLoaderRoute: typeof VideoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AffiliateRoute: AffiliateRoute,
+  ApiRoute: ApiRoute,
+  AsetRoute: AsetRoute,
+  BillingRoute: BillingRoute,
+  CreateRoute: CreateRoute,
+  FavoritesRoute: FavoritesRoute,
+  GalleryRoute: GalleryRoute,
+  GenjutsuRoute: GenjutsuRoute,
+  ImageRoute: ImageRoute,
+  MotionRoute: MotionRoute,
+  ProjectsRoute: ProjectsRoute,
+  SettingsRoute: SettingsRoute,
+  VideoRoute: VideoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

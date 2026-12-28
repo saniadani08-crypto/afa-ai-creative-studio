@@ -1,0 +1,58 @@
+[
+  {
+    "capability": "application code",
+    "source": "uploaded code archive",
+    "outcome": "preserve complete TanStack Start application",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "schema",
+    "source": "no database schema detected",
+    "outcome": "none required",
+    "status": "not_applicable",
+    "next_action": "None."
+  },
+  {
+    "capability": "records",
+    "source": "no record export or persistent data store detected",
+    "outcome": "none required",
+    "status": "not_applicable",
+    "next_action": "None."
+  },
+  {
+    "capability": "auth identities",
+    "source": "no authentication provider detected",
+    "outcome": "none required",
+    "status": "not_applicable",
+    "next_action": "None."
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Lovable CDN asset pointers",
+    "outcome": "preserve pointers",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "external providers",
+    "source": "no connected provider detected",
+    "outcome": "preserve existing unconnected integration boundaries",
+    "status": "verified",
+    "next_action": "None."
+  },
+  {
+    "capability": "public endpoints and secrets",
+    "source": "none detected",
+    "outcome": "none required",
+    "status": "not_applicable",
+    "next_action": "None."
+  },
+  {
+    "capability": "verification",
+    "source": "project tests and preview",
+    "outcome": "verify imported app and Muse 2 behavior",
+    "status": "verified",
+    "next_action": "None."
+  }
+]

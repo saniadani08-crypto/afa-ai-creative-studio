@@ -1,0 +1,33 @@
+# Roadmap
+- [x] Kartu Server 2/3 tiap model video, gambar cyan/emas, ON/OFF dan resolusi/durasi terpisah, pemilihan manual
+- [ ] Sambungan layanan Server 2/3 (menunggu penyedia, koneksi, dan harga asli pemilik)
+- [x] Sidebar PC: logo di atas halaman, tombol di atas, menu aktif putih, dan halaman API di atas Settings
+- [ ] Isi dokumentasi koneksi API key (menunggu panduan pemilik)
+- [x] Label image/video/audio per jenis untuk semua model Video Generator dan preview media; preview gambar tanpa nomor di Genjutsu/Motion Control
+- [x] Antarmuka impor tautan YouTube/TikTok untuk Genjutsu dan Motion Control, validasi 30 detik, pemutar referensi, dan kontrak sambungan VPS
+- [ ] Sambungkan pengunduh video VPS pemilik (menunggu endpoint dan autentikasi VPS)
+- [x] Tampilan studio: Dashboard, Create, Video/Image Generator, Galeri, Aset, Favorit, Projects, Kredit, Settings
+- [ ] Penyimpanan permanen + login Google (Gmail saja) + hapus otomatis 72 jam (Lovable Cloud)
+- [x] Batas prompt per model (20.000 / 15.000)
+- [ ] Nanti: colok API Seedance 2.5 / Flash / HappyWan
+- [x] Halaman Top up (paket kredit, harga contoh) + menu Affiliate + tombol bahasa ID/EN + pop-up login Google
+- [x] Harga paket kredit asli dari pemilik (Starter, Pro, Ultra, Max)
+- [ ] Nanti: pembayaran QRIS dan Binance/USDT
+- [ ] Nanti: Cloudflare Turnstile
+- [ ] Model gambar: belum ditentukan
+- [x] Halaman Genjutsu (ganti karakter di video referensi)
+- [ ] Nanti: colok API Genjutsu
+- [x] Halaman Motion Control (Kling 2.6/3, Standard/Pro)
+- [x] Wan 3.0 / Prime + Gemini Omni 1.2 Flash dan kendali ON/OFF model, resolusi, durasi di Settings
+- [x] Muse 2: Teks/Frame/Reference to Video, 720p/1080p, durasi 10–60 detik, prompt 12.000 karakter, dan harga per durasi
+- [ ] Nanti: colok API Muse 2
+- [x] Kendali durasi terpisah per resolusi untuk semua model Video Generator
+- [x] Maintenance Genjutsu, Motion Control keseluruhan, dan tiap model Motion Control
+- [ ] Kendali model khusus pemilik dan tersimpan global setelah login + Lovable Cloud aktif
+- [ ] Nanti: colok API Kling untuk Motion Control
+- [ ] Konfirmasi: harga Motion Control tetap per video atau per detik
+
+- [x] Batas referensi Seedance/Falcon: jumlah gambar, format, ukuran, durasi media dan durasi generasi.
+- [x] Ganti nama jadi AFA Tech + logo baru; link affiliate mengikuti alamat website
+- [ ] Alamat website (domain) dipasang sendiri oleh pemilik
+- [x] Dashboard: hanya kartu model utama (tanpa Server 2/3) + bagian FAQ
