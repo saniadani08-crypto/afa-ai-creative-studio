@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
-import { LayoutDashboard, Sparkles, Clapperboard, ImageIcon, GalleryHorizontalEnd, FolderOpen, Heart, CreditCard, Settings, CircleChevronLeft, PanelRight, KeyRound } from "lucide-react";
+import { LayoutDashboard, Sparkles, Clapperboard, ImageIcon, GalleryHorizontalEnd, FolderOpen, Heart, CreditCard, Settings, CircleChevronLeft, PanelRight } from "lucide-react";
 import { Logo, Wordmark } from "./logo";
 import { AuthDialog } from "./auth-dialog";
 import { useI18n, LANGS, LANG_META } from "@/lib/i18n";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenuRadioItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
-import { Gift, Globe, Zap, VenetianMask, PersonStanding, Circle, CircleCheck } from "lucide-react";
+import { Globe, Zap, VenetianMask, PersonStanding, Circle, CircleCheck } from "lucide-react";
 
 const NAV = [
   { to: "/", key: "nav_dashboard", icon: LayoutDashboard },
@@ -17,8 +17,6 @@ const NAV = [
   { to: "/gallery", key: "nav_gallery", icon: GalleryHorizontalEnd },
   { to: "/aset", key: "nav_assets", icon: FolderOpen },
   { to: "/billing", key: "nav_credits", icon: CreditCard },
-  { to: "/affiliate", key: "nav_affiliate", icon: Gift },
-  { to: "/api", key: "nav_api", icon: KeyRound },
   { to: "/settings", key: "nav_settings", icon: Settings },
 ] as const;
 

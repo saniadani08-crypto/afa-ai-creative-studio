@@ -405,3 +405,9 @@ export const IDR_PER_USD = 18439;
 export function packPriceUsd(pack: CreditPack): number {
   return Math.round((pack.priceIdr / IDR_PER_USD) * 100) / 100;
 }
+
+// The only admin account. A server must check this too before it changes anything.
+export const ADMIN_EMAIL = "afatechsupport@gmail.com";
+export function isAdmin(email: string | null | undefined): boolean {
+  return typeof email === "string" && email.trim().toLowerCase() === ADMIN_EMAIL;
+}

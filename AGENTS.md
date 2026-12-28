@@ -58,3 +58,4 @@ use the editor.
 - Motion Control model cards use the same localized selection badge and highlight as Video Generator; show pricing only in the existing estimate, not on individual cards.
 - Top-up packs live only in CREDIT_PACKS in src/lib/studio.ts as base credits + bonus; totals, saving percent and price per credit are derived by helpers, so a price change never touches the page.
 - The dashboard lists base video models only; server cards appear in Video Generator and Settings, because the dashboard is an overview.
+- Settings is the account menu; owner maintenance controls render only through AdminPanel on /admin, gated by isAdmin(user.email) from the studio store, so a real sign-in only has to fill the store's user. The client gate is not security: any server that stores flags must re-check the admin itself.

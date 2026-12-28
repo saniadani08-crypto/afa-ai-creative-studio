@@ -31,3 +31,6 @@
 - [x] Ganti nama jadi AFA Tech + logo baru; link affiliate mengikuti alamat website
 - [ ] Alamat website (domain) dipasang sendiri oleh pemilik
 - [x] Dashboard: hanya kartu model utama (tanpa Server 2/3) + bagian FAQ
+- [x] Pengaturan jadi menu akun (profil, Log out, Kredit di HP, Affiliate, API); Affiliate dan API keluar dari sidebar PC; kendali maintenance pindah ke panel admin /admin khusus afatechsupport@gmail.com
+- [ ] Login Google asli + pengecekan admin di server + maintenance tersimpan global (menunggu pilihan pemilik: Lovable Cloud atau VPS/Cloudflare sendiri)
+- [ ] Komisi affiliate: hanya dari top up pertama tiap undangan (dicatat saat pembayaran tersambung)

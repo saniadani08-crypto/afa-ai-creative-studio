@@ -1,7 +1,12 @@
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { defaultVideoControls, GENJUTSU, MOTION_CONTROL, type GalleryItem, type UserAsset, type VideoControls } from "@/lib/studio";
 
+export type StudioUser = { email: string };
+
 type Store = {
+  // Signed-in account; stays null until real sign-in is connected.
+  user: StudioUser | null;
+  signOut: () => void;
   gallery: GalleryItem[];
   assets: UserAsset[];
   videoControls: VideoControls;
@@ -24,7 +29,8 @@ type Store = {
 
 const Ctx = createContext<Store | null>(null);
 
-export function StudioProvider({ children }: { children: ReactNode }) {
+export function StudioProvider({ children, initialUser = null }: { children: ReactNode; initialUser?: StudioUser | null }) {
+  const [user, setUser] = useState<StudioUser | null>(initialUser);
   const [gallery, setGallery] = useState<GalleryItem[]>([]);
   const [assets, setAssets] = useState<UserAsset[]>([]);
   const [videoControls, setVideoControls] = useState<VideoControls>(defaultVideoControls);
@@ -33,6 +39,8 @@ export function StudioProvider({ children }: { children: ReactNode }) {
   const [motionEnabled, setMotionEnabled] = useState(true);
   const [motionModels, setMotionModels] = useState<Record<string, boolean>>(() => Object.fromEntries(MOTION_CONTROL.models.map((model) => [model.id, true])));
   const value: Store = {
+    user,
+    signOut: () => setUser(null),
     gallery,
     assets,
     videoControls,

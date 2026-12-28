@@ -156,3 +156,13 @@ Untuk fitur impor tautan YouTube/TikTok pada Genjutsu dan Motion Control, baca j
 - [Migrasi adapter Nitro ke Cloudflare Vite Plugin](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/tanstack-start/) — referensi pergantian adapter; proyek ini bukan proyek Vercel, jadi jangan menyalin langkah khusus Vercel yang tidak relevan.
 
 Jika dokumentasi resmi berubah, ikuti API yang kompatibel dengan versi proyek dan catat penyesuaiannya tanpa mengubah desain yang sudah disetujui.
+
+## 7. Akun, panel admin, dan affiliate di studio.afatech.sbs
+
+Bagian ini adalah syarat dari pemilik untuk server (VPS/Cloudflare). Tampilan sudah siap; yang belum ada adalah login asli dan penyimpanan.
+
+- Alamat produksi: `https://studio.afatech.sbs`. Daftarkan alamat ini (dan alamat staging) sebagai asal dan callback di kredensial Google yang dipakai untuk login.
+- Admin hanya satu: akun Google dengan email terverifikasi `afatechsupport@gmail.com` (konstanta `ADMIN_EMAIL` di `src/lib/studio.ts`). Server menentukan admin dari email pada sesi yang sudah diverifikasi, bukan dari data yang dikirim browser.
+- Tampilan membaca akun dari `user` di `src/components/studio/store.tsx` (`StudioProvider initialUser`). Setelah login tersambung, isi nilai itu dari sesi server dan sambungkan `signOut` ke penghapusan sesi; halaman Settings dan `/admin` tidak perlu diubah.
+- `/admin` hanya menyembunyikan kendali di tampilan. Status maintenance (model, resolusi, durasi, Genjutsu, Motion Control) harus disimpan global di server, dan setiap permintaan yang mengubahnya harus memeriksa ulang bahwa pemanggilnya admin. Permintaan generate juga harus menolak model/alat yang sedang maintenance.
+- Affiliate: komisi hanya dari top up pertama yang berhasil dari tiap orang yang diundang. Catat pengundang saat pendaftaran lewat `?ref=`, dan beri komisi sekali saja per akun undangan (tahan terhadap notifikasi pembayaran yang terkirim ganda); top up berikutnya tidak menghasilkan komisi.
