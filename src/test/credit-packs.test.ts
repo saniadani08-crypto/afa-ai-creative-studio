@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CREDIT_PACKS, packCredits, packPricePerCredit, packSavingPct } from "@/lib/studio";
+import { CREDIT_PACKS, packPriceUsd, packCredits, packPricePerCredit, packSavingPct } from "@/lib/studio";
 
 const row = (id: string) => {
   const p = CREDIT_PACKS.find((pack) => pack.id === id)!;
@@ -20,5 +20,8 @@ describe("top-up packs", () => {
     const p = CREDIT_PACKS.find((pack) => pack.priceIdr === 100000)!;
     expect(packCredits(p)).toBe(10400);
     expect(p.name.trim()).not.toBe("");
+  });
+  it("Binance prices are the rupiah price converted to US dollars", () => {
+    expect(CREDIT_PACKS.map(packPriceUsd)).toEqual([0.54, 1.36, 2.71, 5.42]);
   });
 });

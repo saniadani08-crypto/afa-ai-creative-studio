@@ -399,3 +399,9 @@ export function packSavingPct(pack: CreditPack): number {
 export function packPricePerCredit(pack: CreditPack): number {
   return pack.priceIdr / packCredits(pack);
 }
+
+// Binance prices are the rupiah price converted at this rate (rupiah for one US dollar, checked 28 Dec 2026).
+export const IDR_PER_USD = 18439;
+export function packPriceUsd(pack: CreditPack): number {
+  return Math.round((pack.priceIdr / IDR_PER_USD) * 100) / 100;
+}
